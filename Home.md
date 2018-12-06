@@ -1,0 +1,9 @@
+### 2018-12-06
+vad har jag gjort?
+Idag har jag valt ide utefrån temat jul. Min fanpage är om julgranspynt. På dagen lekion har jag i min antekningsbok målat upp layout för alla de olika sidorna och de olika medierna. De olika siderna jag har är index.html, pynta,html och buy/köp.html
+vad gick bra?
+När jag kom på min ide gick det fort att göra layouten. Jag tycker att jag kom på en rolig funktion.
+vilka problem hade jag?
+Att komma på ide. 
+vad ska göras nästa gång?
+Starta på projektet. Göra layouten på de olika html sidorna. Starta med css. Jag ska se om jag vill anväda rmb och scss eller sass. 
