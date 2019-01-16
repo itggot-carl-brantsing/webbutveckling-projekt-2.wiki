@@ -1,3 +1,11 @@
+### 2019-01-16
+vad har jag gjort?
+Jag jobbade främst på layouten och första sidan.
+Vad gick bra? 
+Efter lite slit lyckades jag att göra så att layouten ser okej ut. 
+Vilka problem hade jag?
+Jag fick problemet att jag inte kom ihåg hur position fungera helt och hållet.Sedan var det lite små grejer. 
+
 ### 2018-12-06
 vad har jag gjort?
 Idag har jag valt ide utefrån temat jul. Min fanpage är om julgranspynt. På dagen lekion har jag i min antekningsbok målat upp layout för alla de olika sidorna och de olika medierna. De olika siderna jag har är index.html, pynta,html och buy/köp.html
