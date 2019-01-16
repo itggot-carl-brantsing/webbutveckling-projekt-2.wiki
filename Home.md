@@ -1,4 +1,4 @@
-### 2019-01-16
+### 2019-01-10
 vad har jag gjort?
 Jag jobbade främst på layouten och första sidan.
 Vad gick bra? 
