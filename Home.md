@@ -1,3 +1,13 @@
+###
+Vad har jag gjort?
+Idag har jag fixat till layoten typ. Det jag gjorde var att snygga till min nav samt de bilder och text som finns.
+Vad gick bra?
+Jag lyckades att fixa min bilder efter besvär. Min nav och de som kommer bli mina buttons kommer på rätt plats.
+Vilka problem hade jag? 
+Att veta vilket command som är det rätta.
+Vad ska jag göra nästa gång?
+Jag ska göra min menu, lägga till läs lådor och börja på de andra sidorna.
+
 ### 2019-01-10
 vad har jag gjort?
 Jag jobbade främst på layouten och första sidan.
