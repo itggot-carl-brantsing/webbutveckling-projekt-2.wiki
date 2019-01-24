@@ -1,4 +1,4 @@
-###¨2019-01-24
+### 2019-01-24
 Vad har jag gjort?
 ändringar i plan
 tilläggningar mm
