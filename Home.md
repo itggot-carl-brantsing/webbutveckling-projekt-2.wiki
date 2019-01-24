@@ -1,4 +1,15 @@
-###
+###2019-01-24
+Vad har jag gjort?
+ändringar i plan
+tilläggningar mm
+Vad gick bra?
+
+Vilka problem hade jag?
+
+Vad ska jag göra nästa gång?
+
+
+### 2019-01-17
 Vad har jag gjort?
 Idag har jag fixat till layoten typ. Det jag gjorde var att snygga till min nav samt de bilder och text som finns.
 Vad gick bra?
