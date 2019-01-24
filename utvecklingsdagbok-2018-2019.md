@@ -1,10 +1,13 @@
 ### 2019-01-24
 Vad har jag gjort?
-ändringar i plan
-tilläggningar mm
-Vad gick bra?
+Idag har en hel del blivit gjort.Jag har lagt till och gjort klart layouten. Jag la till informationsboxar på index.html. Jag fick ändra i min planering/plan. Istellet för att ha två sycken genomsyngliga lådor valde jag att endast att ha en. Jag ändrade i min plan att använda mig av js för att ända namn på mina div boxar i min nav. Istellet valde jag att inte yeilda den delen och la den i de specifika html documenten för där coden ska vara. Index.html blev klar.
+ 
 
+Vad gick bra?
+Att fixa min menu gick lätt. 
 Vilka problem hade jag?
+Hade ett lite roligt problem. Jag stavade menu meny och därför lades inte min punktlista i menyn men utanför. HUr jag skulle länka.
+
 
 Vad ska jag göra nästa gång?
 
