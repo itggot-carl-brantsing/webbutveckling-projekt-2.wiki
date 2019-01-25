@@ -1,3 +1,7 @@
+###2019-01-25
+Fixade mina länkar mellan de olika html documenten. Fick göra om div till a istellet för att få det att funka.
+
+
 ### 2019-01-24
 ### Vad har jag gjort?
 Idag har en hel del blivit gjort.Jag har lagt till och gjort klart layouten. Jag la till informationsboxar på index.html. Jag fick ändra i min planering/plan. Istellet för att ha två sycken genomsyngliga lådor valde jag att endast att ha en. Jag ändrade i min plan att använda mig av js för att ända namn på mina div boxar i min nav. Istellet valde jag att inte yeilda den delen och la den i de specifika html documenten för där coden ska vara. Index.html blev klar.
