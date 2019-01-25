@@ -1,25 +1,20 @@
 ### 2019-01-24
-Vad har jag gjort?
+### Vad har jag gjort?
 Idag har en hel del blivit gjort.Jag har lagt till och gjort klart layouten. Jag la till informationsboxar på index.html. Jag fick ändra i min planering/plan. Istellet för att ha två sycken genomsyngliga lådor valde jag att endast att ha en. Jag ändrade i min plan att använda mig av js för att ända namn på mina div boxar i min nav. Istellet valde jag att inte yeilda den delen och la den i de specifika html documenten för där coden ska vara. Index.html blev klar.
- 
-
-Vad gick bra?
+### Vad gick bra?
 Att fixa min menu gick lätt. 
-Vilka problem hade jag?
-Hade ett lite roligt problem. Jag stavade menu meny och därför lades inte min punktlista i menyn men utanför. HUr jag skulle länka.
-
-
-Vad ska jag göra nästa gång?
-
-
+### Vilka problem hade jag?
+Hade ett lite roligt problem. Jag stavade menu meny och därför lades inte min punktlista i menyn men utanför. Hur jag skulle länka. Hade lite problem  början med att fixa min box som skulle vara framför grannen. Löste det genom position absolut och sätta procent på hur den ska ligga.
+### Vad ska jag göra nästa gång?
+Tänker börja med att göra klart pynta, där kommer jag troligen följa minna skisser och "planer". 
 ### 2019-01-17
 Vad har jag gjort?
 Idag har jag fixat till layoten typ. Det jag gjorde var att snygga till min nav samt de bilder och text som finns.
-Vad gick bra?
+### Vad gick bra?
 Jag lyckades att fixa min bilder efter besvär. Min nav och de som kommer bli mina buttons kommer på rätt plats.
-Vilka problem hade jag? 
+### Vilka problem hade jag? 
 Att veta vilket command som är det rätta.
-Vad ska jag göra nästa gång?
+### Vad ska jag göra nästa gång?
 Jag ska göra min menu, lägga till läs lådor och börja på de andra sidorna.
 
 ### 2019-01-10
