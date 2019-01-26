@@ -1,6 +1,20 @@
-###2019-01-25
-Fixade mina länkar mellan de olika html documenten. Fick göra om div till a istellet för att få det att funka.
-
+### 2019-01-26
+### Vad har jag gjort?
+Kort och gott, la till en bild i min pynta.html. Gjorde detta genom att skriva in img och den korrecta sökvägen. Lade till sex stycken a för att senare lägga till bilder i buy.  
+### Vad gick bra?
+Typ allt.
+### Vilka problem hade jag?
+Hade lite problem med min sökväg till pynta bilden. Löste detta genom att ladda ner bilden igen placera den utanför alla mappar alltså i site mappen bland html documenten. Sedan lade jag in den i img mappen, då funkade det. 
+### Vad ska jag göra nästa gång?
+Allt. 
+### 2019-01-25
+### Vad har jag gjort?
+Fixade mina länkar mellan de olika html documenten. 
+### Vad gick bra?
+Typ allt.
+### Vilka problem hade jag?
+Att länken inte funka som en div. Fixade det genom att föra om det till a.
+### Vad ska jag göra nästa gång?
 
 ### 2019-01-24
 ### Vad har jag gjort?
