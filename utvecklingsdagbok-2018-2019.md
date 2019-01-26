@@ -2,7 +2,7 @@
 ### Vad har jag gjort?
 Kort och gott, la till en bild i min pynta.html. Gjorde detta genom att skriva in img och den korrecta sökvägen. Lade till sex stycken a för att senare lägga till bilder i buy.  
 ### Vad gick bra?
-Typ allt.
+Att skriva in coden för a bilderna. 
 ### Vilka problem hade jag?
 Hade lite problem med min sökväg till pynta bilden. Löste detta genom att ladda ner bilden igen placera den utanför alla mappar alltså i site mappen bland html documenten. Sedan lade jag in den i img mappen, då funkade det. 
 ### Vad ska jag göra nästa gång?
