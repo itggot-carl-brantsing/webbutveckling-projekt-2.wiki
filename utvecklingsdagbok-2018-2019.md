@@ -1,6 +1,14 @@
 ### 2019-01-26
 ### Vad har jag gjort?
-Kort och gott, la till en bild i min pynta.html. Gjorde detta genom att skriva in img och den korrecta sökvägen. Lade till sex stycken a för att senare lägga till bilder i buy.  
+Transisions(hover), grid hade inte riktigt gjort ett grid så jag fix dispalya ett grid, media curies, flex för bilder,  Pseudoklasser (alla sorts tagar), Semantisk HTML jag spcifikierade namn.
+### Vad gick bra?
+pynta "animeringen" (löste det inte genom js utan att skapa en klon och flytta min tjärna istellet.
+### Vilka problem hade jag?
+få bilder att ta upp hela main inspelning grid 
+
+### 2019-01-26
+### Vad har jag gjort?
+Kort och gott, la till en bild i min pynta.html. Gjorde detta genom att skriva in img tag och den korrecta sökvägen. Lade till sex stycken a för att senare lägga till bilder i buy.  
 ### Vad gick bra?
 Att skriva in coden för a bilderna. 
 ### Vilka problem hade jag?
@@ -13,12 +21,12 @@ Fixade mina länkar mellan de olika html documenten.
 ### Vad gick bra?
 Typ allt.
 ### Vilka problem hade jag?
-Att länken inte funka som en div. Fixade det genom att föra om det till a.
+Att länken inte funka som en div. Fixade det genom att föra om det till a tag.
 ### Vad ska jag göra nästa gång?
 
 ### 2019-01-24
 ### Vad har jag gjort?
-Idag har en hel del blivit gjort.Jag har lagt till och gjort klart layouten. Jag la till informationsboxar på index.html. Jag fick ändra i min planering/plan. Istellet för att ha två sycken genomsyngliga lådor valde jag att endast att ha en. Jag ändrade i min plan att använda mig av js för att ända namn på mina div boxar i min nav. Istellet valde jag att inte yeilda den delen och la den i de specifika html documenten för där coden ska vara. Index.html blev klar.
+Idag har en hel del blivit gjort.Jag har lagt till och gjort klart layouten.Animeringar (menu) Jag la till informationsboxar på index.html. Jag fick ändra i min planering/plan. Istellet för att ha två sycken genomsyngliga lådor valde jag att endast att ha en. Jag ändrade i min plan att använda mig av js för att ända namn på mina div boxar i min nav. Istellet valde jag att inte yeilda den delen och la den i de specifika html documenten för där coden ska vara. Index.html blev klar.
 ### Vad gick bra?
 Att fixa min menu gick lätt. 
 ### Vilka problem hade jag?
